@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|c:\\users\\mybook hype amd\\source\\repos\\sistem kasir sederhana pplg juan alvin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|c:\\users\\mybook hype amd\\source\\repos\\sistem kasir sederhana pplg juan alvin\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|c:\\users\\mybook hype amd\\source\\repos\\sistem kasir sederhana pplg juan alvin\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC5F94C1-145E-4663-AB13-AE706FEF8BC3}|Sistem Kasir Sederhana PPLG Juan Alvin.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAMsBAAAAAAAAAAAxwOcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:51:27.354Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:05:29.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAHsBAAAAAAAAAAASwIgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:55:55.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MyBook Hype AMD\\source\\repos\\Sistem Kasir Sederhana PPLG Juan Alvin\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:49:38.355Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

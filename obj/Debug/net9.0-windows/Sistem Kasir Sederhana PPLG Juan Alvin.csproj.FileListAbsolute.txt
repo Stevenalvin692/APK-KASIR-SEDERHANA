@@ -1,0 +1,16 @@
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\bin\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.exe
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\bin\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.deps.json
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\bin\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.runtimeconfig.json
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\bin\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.dll
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\bin\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.pdb
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\KasirSederhana.Form1.resources
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.csproj.GenerateResource.cache
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.AssemblyInfoInputs.cache
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.AssemblyInfo.cs
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.csproj.CoreCompileInputs.cache
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.dll
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\refint\Sistem Kasir Sederhana PPLG Juan Alvin.dll
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.pdb
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\Sistem Kasir Sederhana PPLG Juan Alvin.genruntimeconfig.cache
+C:\Users\MyBook Hype AMD\source\repos\Sistem Kasir Sederhana PPLG Juan Alvin\obj\Debug\net9.0-windows\ref\Sistem Kasir Sederhana PPLG Juan Alvin.dll
